@@ -36,6 +36,7 @@
   --radius: 14px;
   --sans: "Avenir Next", "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --sans-light: "Avenir", "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;   /* Avenir Next has no Light face (300 falls to Ultra Light); Avenir Light sits between Ultra Light and Regular */
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -67,7 +68,7 @@ a { color: inherit; }
 .eyebrow .dots i { width: 9px; height: 9px; border-radius: 50%; display: block; }
 .eyebrow .dots i + i { margin-left: -3px; }
 h1 { margin: 0; font-weight: 300; font-size: clamp(56px, 10vw, 112px); line-height: 1; letter-spacing: -.02em; }
-.subtitle { margin: 18px auto 0; max-width: 760px; font-size: clamp(19px, 2.6vw, 26px); font-weight: 300; color: #d5d8df; line-height: 1.35; }
+.subtitle { margin: 18px auto 0; max-width: 760px; font-size: clamp(19px, 2.6vw, 26px); font-family: var(--sans-light); font-weight: 300; color: #d5d8df; line-height: 1.35; }
 .authors { margin: 34px auto 0; max-width: 960px; display: flex; flex-wrap: wrap; justify-content: center; column-gap: 26px;
   font-size: 17px; line-height: 1.9; }
 .authors span { white-space: nowrap; }
@@ -106,7 +107,7 @@ h2 { margin: 0 0 22px; font-weight: 400; font-size: clamp(30px, 4vw, 40px); lett
 h2 em { font-style: normal; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 h3 { margin: 0 0 6px; font-weight: 500; font-size: 19px; }
 p { margin: 0 0 16px; }
-.lead { font-size: 19px; color: #d5d8df; font-weight: 300; }
+.lead { font-size: 19px; color: #d5d8df; font-family: var(--sans-light); font-weight: 300; }
 .muted { color: var(--dim); }
 
 section.first { padding-top: 72px; }
@@ -119,14 +120,14 @@ section.last { padding-bottom: 96px; }
 .pillar p { color: var(--dim); font-size: 15.5px; margin: 0; }
 .prose { margin-top: 40px; }
 .prose h3 { font-size: 21px; margin: 34px 0 10px; }
-.prose p { color: #c4c8d0; font-weight: 300; }
+.prose p { color: #c4c8d0; font-family: var(--sans-light); font-weight: 300; }
 .approach { list-style: none; counter-reset: step; margin: 6px 0 0; padding: 0; display: grid; gap: 16px; }
-.approach li { counter-increment: step; position: relative; padding-left: 46px; color: #c4c8d0; font-weight: 300; }
+.approach li { counter-increment: step; position: relative; padding-left: 46px; color: #c4c8d0; font-family: var(--sans-light); font-weight: 300; }
 .approach li::before {
   content: counter(step); position: absolute; left: 0; top: 1px; width: 28px; height: 28px; border-radius: 50%;
   display: grid; place-items: center; font: 500 13px var(--sans); color: var(--fg); border: 1px solid #3a3e48;
 }
-.approach b { color: var(--fg); font-weight: 600; }
+.approach b { color: var(--fg); font-weight: 600; font-family: var(--sans); }
 
 .paper-video { border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #000; }
 .paper-video iframe { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; }
